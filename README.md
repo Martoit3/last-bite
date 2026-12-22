@@ -1,7 +1,16 @@
-You can play this game at https://martoit3.itch.io/last-bite
+# Last Bite 
 
-I made this for Hack Club Voyage, and all you have to do is move left and right with A and D or the left and right arrow keys, hitting food and avoiding obstacles. 
+A game where food falls down, and you have to catch it. However, make sure you don't hit any obstacles (Such as sticks or feathers) 
 
-I would add an image, but I cant figure out how.
+This game includes obstacles, health, a full settings menu, a title screen, and a way for it to get harder over time
+
+You can play this game at https://martoit3.itch.io/last-bite; you shouldn't have to set it up on your computer, as it is a html game
+
+Video:
+https://github.com/user-attachments/assets/ca0077b3-54cb-43a5-bb2f-f8e2ce93622f
+
+
+Thanks to www.1001fonts.com for the fonts, Kenmi's cute fantasy pack for the food and obstacle assets, and https://vexelpoint.itch.io/pixel-ui-kit for the UI stuff
+
 
 I didn't use any AI
