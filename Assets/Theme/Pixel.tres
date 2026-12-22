@@ -1,0 +1,71 @@
+[gd_resource type="Theme" format=3 uid="uid://diljupab4fmyg"]
+
+[ext_resource type="FontFile" uid="uid://ba3nrtg7u2oml" path="res://Assets/editundo.ttf" id="1_ryw7t"]
+[ext_resource type="Texture2D" uid="uid://f0lyjw6077fg" path="res://Assets/pixel-ui-kit/buttons/btn_red_hover.png" id="2_eqsgy"]
+[ext_resource type="Texture2D" uid="uid://7cqyoxv5jnue" path="res://Assets/pixel-ui-kit/buttons/btn_red_pressed.png" id="3_mioxv"]
+[ext_resource type="Texture2D" uid="uid://b08j7gropmjtt" path="res://Assets/pixel-ui-kit/buttons/btn_red_normal.png" id="4_hvn14"]
+[ext_resource type="Texture2D" uid="uid://xjhyrl78b51q" path="res://Assets/pixel-ui-kit/controls/checkbox_on.png" id="5_usebw"]
+[ext_resource type="Texture2D" uid="uid://bk3ejpnlko0n0" path="res://Assets/pixel-ui-kit/controls/checkbox_off.png" id="6_evyjt"]
+[ext_resource type="Texture2D" uid="uid://jovpcqfxm1nt" path="res://Assets/pixel-ui-kit/controls/slider_knob.png" id="7_2270q"]
+[ext_resource type="Texture2D" uid="uid://wwgxkjvjoe72" path="res://Assets/pixel-ui-kit/controls/slider_track.png" id="8_nbf6r"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6xq58"]
+content_margin_left = 4.0
+texture = ExtResource("2_eqsgy")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yp5gi"]
+content_margin_left = 4.0
+content_margin_bottom = 1.0
+texture = ExtResource("3_mioxv")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b2m67"]
+content_margin_left = 4.0
+texture = ExtResource("4_hvn14")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jilg4"]
+content_margin_left = 4.0
+content_margin_bottom = 1.0
+texture = ExtResource("3_mioxv")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4nkqq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ehtkc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_42o5i"]
+texture = ExtResource("8_nbf6r")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[resource]
+Button/fonts/font = ExtResource("1_ryw7t")
+Button/styles/hover = SubResource("StyleBoxTexture_6xq58")
+Button/styles/hover_pressed = SubResource("StyleBoxTexture_yp5gi")
+Button/styles/normal = SubResource("StyleBoxTexture_b2m67")
+Button/styles/pressed = SubResource("StyleBoxTexture_jilg4")
+CheckButton/icons/checked = ExtResource("5_usebw")
+CheckButton/icons/unchecked = ExtResource("6_evyjt")
+HSlider/icons/grabber = ExtResource("7_2270q")
+HSlider/icons/grabber_disabled = ExtResource("7_2270q")
+HSlider/icons/grabber_highlight = ExtResource("7_2270q")
+HSlider/icons/tick = ExtResource("8_nbf6r")
+HSlider/styles/grabber_area = SubResource("StyleBoxEmpty_4nkqq")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxEmpty_ehtkc")
+HSlider/styles/slider = SubResource("StyleBoxTexture_42o5i")

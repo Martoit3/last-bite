@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://bssexlkd00uph"]
+
+[ext_resource type="Script" uid="uid://sq7so5lok6wf" path="res://Code/main_menu.gd" id="1_vr1f0"]
+[ext_resource type="PackedScene" uid="uid://b31c3fw3yfigv" path="res://Scenes/food/Chicken.tscn" id="2_t1dhk"]
+[ext_resource type="PackedScene" uid="uid://b7c474yowfmta" path="res://Scenes/food/Fish.tscn" id="3_5egv6"]
+[ext_resource type="PackedScene" uid="uid://df8ltx2e3pw2r" path="res://Scenes/food/Pork.tscn" id="4_vtepg"]
+[ext_resource type="PackedScene" uid="uid://xt078lpfkegk" path="res://Scenes/food/Steak.tscn" id="5_8dnnj"]
+[ext_resource type="PackedScene" uid="uid://cd8yxt6lv6cqv" path="res://Scenes/food/Tomato.tscn" id="6_m3bi6"]
+[ext_resource type="PackedScene" uid="uid://bgs4he8qw8y1m" path="res://Scenes/trash/Feather.tscn" id="7_wyh8j"]
+[ext_resource type="PackedScene" uid="uid://cpxjg4ir4hwrb" path="res://Scenes/trash/Paper.tscn" id="8_ujyyl"]
+[ext_resource type="PackedScene" uid="uid://dlff3pok3g6wt" path="res://Scenes/trash/Stick.tscn" id="9_mkpwh"]
+[ext_resource type="PackedScene" uid="uid://biiwb7il3onoe" path="res://Scenes/trash/Wood.tscn" id="10_4nkqq"]
+[ext_resource type="Texture2D" uid="uid://dc8rktvtqe1em" path="res://Assets/bg.png" id="11_ujyyl"]
+[ext_resource type="FontFile" uid="uid://ba3nrtg7u2oml" path="res://Assets/editundo.ttf" id="12_mkpwh"]
+[ext_resource type="PackedScene" uid="uid://cuq3t0w7phr7y" path="res://Scenes/settings.tscn" id="12_t1dhk"]
+[ext_resource type="Texture2D" uid="uid://b08j7gropmjtt" path="res://Assets/pixel-ui-kit/buttons/btn_red_normal.png" id="13_4nkqq"]
+[ext_resource type="AudioStream" uid="uid://dak6rb66cgtvb" path="res://Assets/Sounds/BiteBg.mp3" id="13_5egv6"]
+[ext_resource type="Texture2D" uid="uid://7cqyoxv5jnue" path="res://Assets/pixel-ui-kit/buttons/btn_red_pressed.png" id="14_ehtkc"]
+[ext_resource type="Texture2D" uid="uid://f0lyjw6077fg" path="res://Assets/pixel-ui-kit/buttons/btn_red_hover.png" id="15_6dk6o"]
+[ext_resource type="Theme" uid="uid://diljupab4fmyg" path="res://Assets/Theme/Pixel.tres" id="16_mkpwh"]
+[ext_resource type="FontFile" uid="uid://dmfr440gy2w6l" path="res://Assets/Pixel Game.otf" id="17_jr6u5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6m47u"]
+atlas = ExtResource("11_ujyyl")
+region = Rect2(0, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84iac"]
+atlas = ExtResource("11_ujyyl")
+region = Rect2(320, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n0dv"]
+atlas = ExtResource("11_ujyyl")
+region = Rect2(640, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ne6ao"]
+atlas = ExtResource("11_ujyyl")
+region = Rect2(960, 0, 320, 180)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tt8ml"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6m47u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_84iac")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n0dv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ne6ao")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pqxrt"]
+texture = ExtResource("13_4nkqq")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2kfhq"]
+texture = ExtResource("14_ehtkc")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sneaw"]
+texture = ExtResource("15_6dk6o")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[node name="Main Menu" type="Node2D" unique_id=1313081843]
+script = ExtResource("1_vr1f0")
+food_scenes = Array[PackedScene]([ExtResource("2_t1dhk"), ExtResource("3_5egv6"), ExtResource("4_vtepg"), ExtResource("5_8dnnj"), ExtResource("6_m3bi6")])
+trash_scenes = Array[PackedScene]([ExtResource("7_wyh8j"), ExtResource("8_ujyyl"), ExtResource("9_mkpwh"), ExtResource("10_4nkqq")])
+
+[node name="BG" type="Node2D" parent="." unique_id=1735414180]
+
+[node name="TileMapLayer" type="AnimatedSprite2D" parent="BG" unique_id=1221796552]
+position = Vector2(160, 90)
+sprite_frames = SubResource("SpriteFrames_tt8ml")
+autoplay = "default"
+frame_progress = 0.23743227
+
+[node name="ColorRect" type="ColorRect" parent="BG" unique_id=1282004323]
+offset_right = 319.0
+offset_bottom = 180.0
+color = Color(0, 0, 0, 0.4392157)
+
+[node name="Timer" type="Timer" parent="." unique_id=561309093]
+wait_time = 0.415
+autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=815913267]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=641476080]
+offset_left = 115.0
+offset_top = 84.0
+offset_right = 210.0
+offset_bottom = 118.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("12_mkpwh")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_pqxrt")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2kfhq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_sneaw")
+text = "Start"
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=1558963360]
+offset_left = 114.0
+offset_top = 128.0
+offset_right = 212.0
+offset_bottom = 165.0
+theme = ExtResource("16_mkpwh")
+theme_override_constants/click_margin = 0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("12_mkpwh")
+theme_override_font_sizes/font_size = 23
+text = "Settings"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=535199777]
+offset_left = 60.0
+offset_top = 27.0
+offset_right = 258.0
+offset_bottom = 96.0
+theme_override_constants/outline_size = 6
+theme_override_fonts/normal_font = ExtResource("17_jr6u5")
+text = "Last Bite"
+resize_font_to_fit = true
+
+[node name="Settings" parent="CanvasLayer" unique_id=1880613463 instance=ExtResource("12_t1dhk")]
+offset_top = -167.0
+offset_right = 0.0
+offset_bottom = -167.0
+
+[node name="BG_Music" type="AudioStreamPlayer2D" parent="." unique_id=1370635098]
+stream = ExtResource("13_5egv6")
+volume_db = 3.795
+autoplay = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Button2" to="." method="_on_button_2_pressed"]

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://biiwb7il3onoe"]
+
+[ext_resource type="Script" uid="uid://c0mvr4ot771ae" path="res://Code/trash.gd" id="1_k7kis"]
+[ext_resource type="Texture2D" uid="uid://b0v5w8wpx0kth" path="res://Assets/Resources_Icons_Outline.png" id="2_gx0nq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7kis"]
+atlas = ExtResource("2_gx0nq")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrvdk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k7kis")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrvdk"]
+size = Vector2(10, 10)
+
+[node name="trash" type="Area2D" unique_id=1437088887]
+script = ExtResource("1_k7kis")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1887117570]
+position = Vector2(-0.50000095, 0.50000095)
+sprite_frames = SubResource("SpriteFrames_xrvdk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1791746530]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_xrvdk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://brg5nngfdbtc8"]
+
+[ext_resource type="Script" uid="uid://dyeeyqp5ljq71" path="res://Code/heart.gd" id="1_d0aq2"]
+[ext_resource type="Texture2D" uid="uid://c2vagc5f7jbq3" path="res://Assets/Hearts/Heart_Full_64.png" id="2_d0aq2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrvdk"]
+size = Vector2(16, 13)
+
+[node name="heart" type="Area2D" unique_id=1437088887]
+script = ExtResource("1_d0aq2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=28598480]
+scale = Vector2(0.24218749, 0.24218749)
+texture = ExtResource("2_d0aq2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1791746530]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_xrvdk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
